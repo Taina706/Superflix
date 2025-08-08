@@ -1,0 +1,97 @@
+body  { 
+     color: white;
+     background: black;
+     margin: 0px;
+     font-family: "Caprasimo", serif;
+     margin-bottom: 100px;
+}
+
+
+header {
+     border-bottom: solid 3px rgb(229, 10, 9);
+     padding: 20px;
+     font-size: 32px;
+     color: rgb(229, 10, 9);
+}
+
+.chamada {
+     background: rgb(32, 30, 48);
+     padding-bottom: 80px; 
+     padding-top: 80px;
+     display: flex;
+     justify-content: center;
+}
+
+.chamada-texto {
+     margin-right: 5%;
+     font-family: "Oswald", sans-serif;
+}
+
+h1 {
+     font-size: 30px;
+     margin-left: 5%;
+}
+
+p{
+     font-size: 18px;
+     margin-left: 5%;
+}
+img {
+     height: 200px;
+}
+
+.categoria-filmes {
+     display: flex;
+     overflow-x: auto;
+     gap: 10px;
+ }
+ 
+ .categoria {
+     padding-left: 20px;
+     padding-right: 20px;
+     font-family: "Oswald", sans-serif;
+     margin-top: 50px;
+
+}
+
+.categoria-filmes img {
+    opacity: 0.5;
+     }
+
+.categoria-filmes img:hover {
+     opacity: 1.0;
+     border: 2px solid rgb(128, 0, 11);
+}
+
+.categoria h2 {
+     color: rgb(228, 21, 21);
+}
+
+.categoria-filmes2 {
+     display: flex;
+     overflow-x: auto;
+     gap: 10px;
+ }
+.categoria-filmes2 img {
+     opacity: 0.5;
+}
+
+.categoria-filmes2 img:hover {
+     opacity: 1.0;
+     border: 2px solid rgb(128, 0, 11);
+}
+
+.categoria-filmes3 {
+     display: flex;
+     overflow-x: auto;
+     gap: 10px;
+ }
+
+ .categoria-filmes3 img {
+     opacity: 0.5;
+}
+
+.categoria-filmes3 img:hover {
+     opacity: 1.0;
+     border: 2px solid rgb(128, 0, 11);
+}
